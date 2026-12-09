@@ -4,7 +4,7 @@ Confluence Obsidian Sync 플러그인이 포함된 Obsidian vault template입니
 
 Template version: `0.0.4`
 
-Plugin / CLI version: `0.1.65`
+Plugin / CLI version: `0.1.66`
 
 ## 시작
 
@@ -64,7 +64,6 @@ confluence-sync check --vault '/절대/경로/vault'
 confluence-sync status --vault '/절대/경로/vault'
 confluence-sync pull-tree --vault '/절대/경로/vault'
 confluence-sync pull-page --vault '/절대/경로/vault' --file 'confluence/프로젝트/문서.md'
-confluence-sync push-page --vault '/절대/경로/vault' --file 'confluence/프로젝트/문서.md' --yes
 ```
 
 Windows PowerShell에서도 같은 설치 명령을 사용하며 vault 경로는 `--vault 'C:\Users\사용자\Documents\vault'`처럼 지정합니다.
@@ -100,6 +99,6 @@ confluence-sync init --vault '/절대/경로/vault' --root 'https://example.atla
 confluence-sync pull-tree --vault '/절대/경로/vault' --project 'confluence/프로젝트'
 ```
 
-`init` 결과의 `project.localFolderPath`를 `--project`에 사용합니다. 페이지와 폴더 루트 URL을 지원합니다. 기존 문서 한 개만 Push할 수 있으며 위험한 작업에는 `--yes`가 필요합니다. JSON 결과·종료 코드·부분 실패 복구는 [플러그인 README](https://github.com/Sharknia/confluence-obsidian-sync#json-결과와-복구)를 확인하세요.
+`init` 결과의 `project.localFolderPath`를 `--project`에 사용합니다. 페이지와 폴더 루트 URL을 지원합니다. Confluence에서 문서를 받기만 하며, 로컬 수정본을 덮어쓰는 작업에는 `--yes`가 필요합니다. JSON 결과·종료 코드·부분 실패 복구는 [플러그인 README](https://github.com/Sharknia/confluence-obsidian-sync#json-결과와-복구)를 확인하세요.
 
 업데이트된 플러그인과 CLI는 `.confluence-sync/operation.lock`을 공유합니다. 동기화 중 같은 파일을 다른 에디터에서 동시에 편집하지 마세요.
