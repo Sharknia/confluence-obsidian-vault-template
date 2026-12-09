@@ -4,7 +4,7 @@ Confluence Obsidian Sync 플러그인이 포함된 Obsidian vault template입니
 
 Template version: `0.0.4`
 
-Plugin / CLI version: `0.1.64`
+Plugin / CLI version: `0.1.65`
 
 ## 시작
 
